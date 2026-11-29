@@ -7,7 +7,7 @@ public class PlayerMovement : MonoBehaviour
     public float speed = 12f;
 
     //Variables para Gravedad
-    private float gravity = -9.81f;
+    private float gravity = -15;
     Vector3 velocity;
     
     //Variables para comprobar el Suelo
