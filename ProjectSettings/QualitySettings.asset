@@ -48,7 +48,7 @@ QualitySettings:
     asyncUploadBufferSize: 16
     asyncUploadPersistentBuffer: 1
     resolutionScalingFixedDPIFactor: 1
-    customRenderPipeline: {fileID: 11400000, guid: d06d289864d46c644ac38b7462b5d8e8, type: 2}
+    customRenderPipeline: {fileID: 11400000, guid: 853dddefd10bad04c96fb75708116e77, type: 2}
     terrainQualityOverrides: 0
     terrainPixelError: 1
     terrainDetailDensityScale: 1
@@ -101,7 +101,7 @@ QualitySettings:
     asyncUploadBufferSize: 16
     asyncUploadPersistentBuffer: 1
     resolutionScalingFixedDPIFactor: 1
-    customRenderPipeline: {fileID: 11400000, guid: 90020e936d72dba489ef9f076902f126, type: 2}
+    customRenderPipeline: {fileID: 11400000, guid: 7336fb6b0d4ba444ebd452736319d7fe, type: 2}
     terrainQualityOverrides: 0
     terrainPixelError: 1
     terrainDetailDensityScale: 1
@@ -154,7 +154,7 @@ QualitySettings:
     asyncUploadBufferSize: 16
     asyncUploadPersistentBuffer: 1
     resolutionScalingFixedDPIFactor: 1
-    customRenderPipeline: {fileID: 11400000, guid: 7b2fda278cc4815488e365a932b642f4, type: 2}
+    customRenderPipeline: {fileID: 11400000, guid: ce3d983fdf465b74b87175dbcfd2ea6e, type: 2}
     terrainQualityOverrides: 0
     terrainPixelError: 1
     terrainDetailDensityScale: 1
@@ -207,7 +207,7 @@ QualitySettings:
     asyncUploadBufferSize: 16
     asyncUploadPersistentBuffer: 1
     resolutionScalingFixedDPIFactor: 1
-    customRenderPipeline: {fileID: 11400000, guid: c25f6eb2c9f7c9f449f09e1304d6df69, type: 2}
+    customRenderPipeline: {fileID: 11400000, guid: 1ed924a63ce92664e832d1ea51533ba1, type: 2}
     terrainQualityOverrides: 0
     terrainPixelError: 1
     terrainDetailDensityScale: 1
@@ -260,7 +260,7 @@ QualitySettings:
     asyncUploadBufferSize: 16
     asyncUploadPersistentBuffer: 1
     resolutionScalingFixedDPIFactor: 1
-    customRenderPipeline: {fileID: 11400000, guid: 96cea12d5fc64214b836a0d672f44521, type: 2}
+    customRenderPipeline: {fileID: 11400000, guid: 3f4c1ae7f740afd4d9e0c197ad594bf6, type: 2}
     terrainQualityOverrides: 0
     terrainPixelError: 1
     terrainDetailDensityScale: 1
